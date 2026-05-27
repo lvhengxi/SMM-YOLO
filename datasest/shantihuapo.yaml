@@ -1,0 +1,13 @@
+train: E:\tuhua_kang\ssj\shantihuapo\train  # train images (relative to 'path') 128 images
+val: E:\tuhua_kang\ssj\shantihuapo\val  # val images (relative to 'path') 128 images
+test:  E:\tuhua_kang\ssj\shantihuapo\test
+
+nc: 1
+names: ['LANDSLIDE']
+
+roboflow:
+  workspace: tharun-hd6k6
+  project: landslide-detection-tgzrj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tharun-hd6k6/landslide-detection-tgzrj/dataset/1

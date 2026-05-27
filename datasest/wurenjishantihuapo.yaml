@@ -1,0 +1,13 @@
+train: E:\tuhua_kang\ssj\wurenjishantihuapo\train  # train images (relative to 'path') 128 images
+val: E:\tuhua_kang\ssj\wurenjishantihuapo\val  # val images (relative to 'path') 128 images
+test:  E:\tuhua_kang\ssj\wurenjishantihuapo\test # test images (optional)
+
+nc: 1
+names: ['0']
+
+roboflow:
+  workspace: landslide-detection-sdqh7
+  project: landslide-detection-gumrd
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/landslide-detection-sdqh7/landslide-detection-gumrd/dataset/1
